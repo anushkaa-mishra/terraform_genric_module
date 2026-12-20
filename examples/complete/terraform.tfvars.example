@@ -1,0 +1,22 @@
+# Copy this file to terraform.tfvars and update values for your project.
+# Never commit real passwords or secrets to Git!
+
+# subscription_id = "00000000-0000-0000-0000-000000000000"
+project_name = "myproj"
+environment  = "dev"
+location     = "centralindia"
+
+common_tags = {
+  Owner      = "DevOps Team"
+  CostCenter = "Engineering"
+}
+
+# Toggle optional services on/off per project or environment
+enable_aks        = false
+enable_vm         = false
+enable_postgresql = false
+
+# Fill these only if you enable the matching service above:
+# ssh_public_key          = "ssh-rsa AAAAB3NzaC1yc2E..."
+# postgres_admin_password = "ChangeMe@StrongPass123!"
+
